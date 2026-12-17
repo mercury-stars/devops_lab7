@@ -162,4 +162,5 @@ cython_debug/
 #.idea/
 
 docker-compose.yml
-frontend/
+frontend/.venv/
+.pytest_cache/
